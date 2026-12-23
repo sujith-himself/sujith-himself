@@ -1,7 +1,7 @@
 Building at the intersection of **Agentic AI**, **Offensive Security**, and **Systems Software**.
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,cpp,python,ts,js,nodejs,react,git&theme=dark" height="36" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=linux,cpp,python,docker,git&theme=dark" height="36" alt="Tech Stack" />
 </p>
 
 Bulding Secure and Effective AI infrastucture.
