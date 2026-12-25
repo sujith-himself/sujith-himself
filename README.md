@@ -12,6 +12,4 @@ Building at the intersection of **Agentic AI**, **Offensive Security**, and **Sy
   <img src="https://img.shields.io/badge/llama.cpp-161b22?style=flat-square&logo=cplusplus&logoColor=white" alt="llama.cpp" />
 </p>
 
-Building Secure and Effective AI Infrastructure.
-
 [sujith.tech](https://sujith.tech) · [LinkedIn](https://in.linkedin.com/in/sujith-himself) · [contact@sujith.tech](mailto:contact@sujith.tech)
